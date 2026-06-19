@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" role="img" aria-labelledby="title desc">
+  <title id="title">Salon Chair &amp; Beauty Tools</title>
+  <desc id="desc">Decorative placeholder image. Replace with your own business photo.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c76d86" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#21151a" stop-opacity="1"/>
+    </linearGradient>
+    <radialGradient id="r" cx="72%" cy="18%" r="70%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="650" fill="#fff7f8"/>
+  <rect x="28" y="28" width="844" height="594" rx="46" fill="url(#g)"/>
+  <rect x="28" y="28" width="844" height="594" rx="46" fill="url(#r)"/>
+  <circle cx="730" cy="145" r="92" fill="#fff" opacity="0.15"/>
+  <circle cx="160" cy="500" r="130" fill="#fff" opacity="0.1"/>
+  <path d="M138 436 C 248 334, 343 492, 451 376 S 659 276, 764 398" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity="0.42"/>
+  <rect x="180" y="184" width="540" height="250" rx="34" fill="#fff" opacity="0.14"/>
+  <rect x="215" y="219" width="470" height="40" rx="20" fill="#fff" opacity="0.26"/>
+  <rect x="215" y="286" width="360" height="28" rx="14" fill="#fff" opacity="0.22"/>
+  <rect x="215" y="335" width="410" height="28" rx="14" fill="#fff" opacity="0.18"/>
+  <text x="450" y="515" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="42" font-weight="700" opacity="0.95">Salon Chair &amp; Beauty Tools</text>
+  <text x="450" y="560" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3" opacity="0.75">REPLACE WITH YOUR PHOTO</text>
+</svg>
